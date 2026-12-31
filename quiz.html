@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis | ANATOMIA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">ANATOMIA<span>.</span></div>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="index.html">Beranda</a>
+            <a href="organs.html">Organ Pencernaan</a>
+            <a href="process.html">Proses Pencernaan</a>
+            <a href="enzymes.html">Enzim Pencernaan</a>
+            <a href="quiz.html" class="active">Quiz</a>
+            <a href="index.html#about">About</a>
+        </nav>
+    </header>
+
+    <section class="quiz-hero">
+        <div>
+            <span class="section-tag">UJI PENGETAHUANMU</span>
+            <h1>ANATOMIA <span>Quiz Challenge</span></h1>
+            <p>
+                Seberapa jauh kamu mengenal sistem pencernaan manusia?
+                Uji pengetahuanmu melalui lima level tantangan!
+            </p>
+        </div>
+        <div class="quiz-hero-icon">🧠</div>
+    </section>
+
+    <main class="quiz-container">
+
+        <section id="levelSection">
+            <div class="section-heading">
+                <span class="section-tag">5 TAHAP PEMBELAJARAN</span>
+                <h2>Pilih Level Tantangan</h2>
+                <p>
+                    Pilih level yang ingin kamu kerjakan dan uji
+                    pemahamanmu tentang sistem pencernaan manusia.
+                </p>
+            </div>
+
+            <div id="levelGrid" class="level-grid"></div>
+        </section>
+
+        <section id="gameSection" class="quiz-game hidden">
+
+            <button class="back-button" id="backButton">
+                ← Kembali ke Level
+            </button>
+
+            <div class="quiz-game-header">
+                <div>
+                    <span class="section-tag" id="levelLabel">LEVEL 1</span>
+                    <h2 id="levelTitle">Pengenalan Sistem Pencernaan</h2>
+                </div>
+                <div class="question-counter" id="questionCounter">
+                    Soal 1 dari 5
+                </div>
+            </div>
+
+            <div class="question-progress">
+                <div id="questionProgressBar"></div>
+            </div>
+
+            <div class="question-card">
+                <span class="question-number" id="questionNumber">
+                    PERTANYAAN 01
+                </span>
+
+                <h3 id="questionText">Pertanyaan akan muncul di sini.</h3>
+
+                <div id="answerOptions" class="answer-options"></div>
+
+                <p id="answerFeedback" class="answer-feedback"></p>
+
+                <button id="nextButton" class="btn-primary" disabled>
+                    Pertanyaan Berikutnya →
+                </button>
+            </div>
+
+        </section>
+
+        <section id="resultSection" class="quiz-result hidden">
+            <div class="result-icon" id="resultIcon">🏆</div>
+            <span class="section-tag">HASIL TANTANGAN</span>
+            <h2 id="resultTitle">Level Selesai!</h2>
+            <p id="resultMessage"></p>
+
+            <div class="result-score">
+                <strong id="finalScore">0</strong>
+                <span>Nilai Kamu</span>
+            </div>
+
+            <p id="correctAnswerCount"></p>
+
+            <div class="result-actions">
+                <button id="retryButton" class="btn-primary">
+                    Ulangi Level
+                </button>
+
+                <button id="levelMenuButton" class="back-button">
+                    Kembali ke Level
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <h2>ANATOMIA<span>.</span></h2>
+        <p>Belajar mengenal tubuh manusia dengan cara yang menyenangkan.</p>
+        <small>© 2026 ANATOMIA. Media Pembelajaran Sistem Pencernaan Manusia.</small>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+</html>
